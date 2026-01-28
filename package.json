@@ -1,0 +1,20 @@
+{
+  "name": "landscape-ar",
+  "version": "0.1.0",
+  "description": "An augmented reality application for exploring and interacting with landscape environments",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "echo 'Starting Landscape AR...'",
+    "build": "echo 'Building Landscape AR...'",
+    "test": "echo 'Running tests...'",
+    "lint": "echo 'Running linter...'"
+  },
+  "keywords": [
+    "augmented-reality",
+    "ar",
+    "landscape",
+    "mobile"
+  ],
+  "author": "",
+  "license": "MIT"
+}
